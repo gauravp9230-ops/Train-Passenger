@@ -1,0 +1,6 @@
+{
+  "name": "ClearBoard — Train Passenger Management Prototype",
+  "description": "Exit-first train boarding and platform crowd management prototype with Passenger, Platform Staff, and Control Room views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
